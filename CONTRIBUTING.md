@@ -1,7 +1,7 @@
 # Securecrt
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/Securecrt-Latest-Version-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/Securecrt-Latest-Version-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 Securecrt is a developer-centric tool designed to accelerate software engineering, streamline database administration, and enhance coding productivity.
